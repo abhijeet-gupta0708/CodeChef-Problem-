@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 16 | 10 |
+| 17 | 10 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (7)
+- [Uncategorized](#uncategorized) (8)
 - [brute force](#brute-force) (2)
 - [constructive algorithms](#constructive-algorithms) (1)
 - [games](#games) (1)
@@ -36,6 +36,7 @@
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/abhijeet-gupta0708/CodeChef-Problem-/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/abhijeet-gupta0708/CodeChef-Problem-/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
 | 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/abhijeet-gupta0708/CodeChef-Problem-/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.cpp) |
+| 2295D | [Big Jumps](https://codeforces.com/contest/2295/problem/D) | Unrated | [C++17 (GCC 7-32)](https://github.com/abhijeet-gupta0708/CodeChef-Problem-/blob/HEAD/2295/D%20-%20Big%20Jumps/solution.cpp) |
 
 ### brute force
 
